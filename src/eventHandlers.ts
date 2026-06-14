@@ -1,13 +1,13 @@
 const messages: string[] = [
   "",
-  "You know",
-  "I always wanted to tell you something",
-  "But I didin't know how...",
-  "I guess you already know it",
-  "But I never told you",
-  "So I just want to tell you...",
-  "that I reeeeeeally",
-  "love you <3",
+  "You already know...",
+  "I gave you too many chances",
+  "and gave my maximum, even if it seemed like nothing...",
+  "That was my actual maximum...",
+  "Thought that you could stay, and maybe help...",
+  "You left, like I did nothing, and meant nothing to you",
+  "Goodbye",
+  "(;"
 ];
 
 const last_msg: string = "Do you? :)";
